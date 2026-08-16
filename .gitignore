@@ -1,0 +1,10 @@
+# Configuration with sensitive tokens
+config.json
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS files
+.DS_Store
